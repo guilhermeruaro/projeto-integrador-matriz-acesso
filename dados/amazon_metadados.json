@@ -1,0 +1,10 @@
+{
+  "linhas_origem": 36063,
+  "colunas_origem": 33264,
+  "grupos_origem": 9117,
+  "amostra": 12057,
+  "sha256_amostra": "630aebe97cce14b0f65e1d753880641904cfe5db846f5a85dcc8a5f836f50b36",
+  "cobertura_grupos_treino": 0.3849893483367018,
+  "fonte": "https://archive.ics.uci.edu/static/public/216/amazon+access+samples.zip",
+  "licenca": "CC BY 4.0"
+}
